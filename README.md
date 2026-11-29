@@ -16,7 +16,6 @@ It performs basic mathematical operations: add, subtract, multiply, divide, powe
 ## Prerequisite(s)
 
 - You need to have Python 3 installed on your computer.
-- You will need `pip` (Python Package Index) to be able to install the Git hook.
 
 ## Testing
 
@@ -32,15 +31,15 @@ To test all the operations, run `./check.sh`. It contains seven different tests:
 
 In addition to these five tests, there are also 12 other tests for the processing calculator (CSV files). The results of these tests are of a `tuple` type:
 
-- `test_process_add_calculation` 
--`test_process_multiply_calculation `
-- `test_process_subtract_calculation_as_floating_point`
-- `test_process_divide_calculation `
-- `test_process_invalid_operation`
-- `test_process_division_by_zero`
-- `test_process_invalid_number`
-- `test_process_non_numeric_number`
-- `test_process_exponential_number`
+- `test_process_add_calculation()` 
+- `test_process_multiply_calculation()`
+- `test_process_subtract_calculation_as_floating_point()`
+- `test_process_divide_calculation()`
+- `test_process_invalid_operation()`
+- `test_process_division_by_zero()`
+- `test_process_invalid_number()`
+- `test_process_non_numeric_number()`
+- `test_process_exponential_number()`
 
 Miscellaneous tests:
 
@@ -66,8 +65,8 @@ git clone https://github.com/sednoids/Calculator.git
 This repository makes use of a **pre-commit** Git hook, which checks all tests pass before committing. To get this working run:
 
 ```
-pip install pre-commit
-pre-commit install
-pre-commit pre-commit-config > .git/hooks/
+mv pre-commit-config .git/hooks/pre-commit
+cd .git/hooks/pre-commit
+chmod +x pre-commit
 ```
 
