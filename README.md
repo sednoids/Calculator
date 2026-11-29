@@ -11,12 +11,16 @@ It performs basic mathematical operations: add, subtract, multiply, divide, powe
 - Run `./run.sh` from your terminal. Ensure that the file has permissions to be ran as a program.
 - Enter the first operand, then the operator (+, -, *, /, ^, %), then enter the second operand.
 - The program prints out: `Result: [Answer]`.
-- To stop the program, press Ctrl+C to trigger a `KeyboardInterrupt`. 
+- To stop the program, press Ctrl+C to trigger a `KeyboardInterrupt`.
 
 ## Prerequisite(s)
 
 - You need to have Python 3 installed on your computer.
 - You will need `pip` (Python Package Index) to be able to install the Git hook.
+
+## Acceptance criteria
+
+All the acceptance criteria can be found in `REQUIREMENTS.md`.
 
 ## Testing
 
