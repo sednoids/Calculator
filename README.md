@@ -73,4 +73,5 @@ mv pre-commit-config .git/hooks/pre-commit
 cd .git/hooks/pre-commit
 chmod +x pre-commit
 ```
+Take note that the `pre-commit` hook assumes that the Calculator file is within the 'Documents' folder. If you need to store it somewhere else, edit `pre-commit-config` with your working directory to the `check.sh` file **before** executing the aforementioned commands.
 
