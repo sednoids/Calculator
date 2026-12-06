@@ -1,0 +1,388 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.6.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/emmanuel/Documents/Calculator
+plugins: anyio-4.13.0
+collecting ... collected 17 items
+
+test_batch_calculator.py::test_process_add_calculation FAILED            [  5%]
+test_batch_calculator.py::test_process_multiply_calculation FAILED       [ 11%]
+test_batch_calculator.py::test_process_subtract_calculation_as_floating_point FAILED [ 17%]
+test_batch_calculator.py::test_process_divide_calculation FAILED         [ 23%]
+test_batch_calculator.py::test_process_invalid_operation FAILED          [ 29%]
+test_batch_calculator.py::test_process_division_by_zero FAILED           [ 35%]
+test_batch_calculator.py::test_process_invalid_number FAILED             [ 41%]
+test_batch_calculator.py::test_process_non_numberic_number FAILED        [ 47%]
+test_batch_calculator.py::test_process_exponential_number FAILED         [ 52%]
+test_calculator.py::test_add PASSED                                      [ 58%]
+test_calculator.py::test_subtract PASSED                                 [ 64%]
+test_calculator.py::test_multiply PASSED                                 [ 70%]
+test_calculator.py::test_divide PASSED                                   [ 76%]
+test_calculator.py::test_exp PASSED                                      [ 82%]
+test_calculator.py::test_modulo PASSED                                   [ 88%]
+test_calculator.py::test_circleArea PASSED                               [ 94%]
+test_calculator.py::test_multiplication_by_zero PASSED                   [100%]
+
+=================================== FAILURES ===================================
+_________________________ test_process_add_calculation _________________________
+
+    def test_process_add_calculation():
+>       assert process_calculation("add", "5", "5") == ("OK", 10.0, "")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:5: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'add', a_text = '5', b_text = '5'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+______________________ test_process_multiply_calculation _______________________
+
+    def test_process_multiply_calculation():
+>       assert process_calculation("multiply", "6", "7") == ("OK", 42.0, "")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:8: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'multiply', a_text = '6', b_text = '7'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+_____________ test_process_subtract_calculation_as_floating_point ______________
+
+    def test_process_subtract_calculation_as_floating_point():
+>       assert process_calculation("subtract", "42.0", "42.0") == ("OK", 0.0, "")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:11: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'subtract', a_text = '42.0', b_text = '42.0'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+_______________________ test_process_divide_calculation ________________________
+
+    def test_process_divide_calculation():
+>       assert process_calculation("divide", "6", "2") == ("OK", 3.0, "")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'divide', a_text = '6', b_text = '2'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+________________________ test_process_invalid_operation ________________________
+
+    def test_process_invalid_operation():
+>       assert process_calculation("something", "3", "9") == ("ERROR", "","UNKOWN_OPERATION")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'something', a_text = '3', b_text = '9'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+________________________ test_process_division_by_zero _________________________
+
+    def test_process_division_by_zero():
+>       assert process_calculation("divide", "0", "0") == ("ERROR", "", "DIVISION_BY_ZERO")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'divide', a_text = '0', b_text = '0'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+_________________________ test_process_invalid_number __________________________
+
+    def test_process_invalid_number():
+>       assert process_calculation("subtract", "", "3") == ("ERROR", "", "INVALID_NUMBER")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'subtract', a_text = '', b_text = '3'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+_______________________ test_process_non_numberic_number _______________________
+
+    def test_process_non_numberic_number():
+>       assert process_calculation("multiply", "two", "three") == ("ERROR", "", "INVALID_NUMBER")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:26: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'multiply', a_text = 'two', b_text = 'three'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+_______________________ test_process_exponential_number ________________________
+
+    def test_process_exponential_number():
+>       assert process_calculation("exponential", "3", "3") == ("OK", 27.0, "")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_batch_calculator.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+operation = 'exponential', a_text = '3', b_text = '3'
+
+    def process_calculation(operation, a_text, b_text):
+    
+        # try:
+        #     a = float(a_text)
+        #     b = float(b_text)
+    
+        #     match operation:
+        #         case "add":
+        #             return ("OK", add(a, b), "")
+        #         case "subtract":
+        #             return ("OK", subtract(a, b), "")
+        #         case "multiply":
+        #             return ("OK", multiply(a, b), "")
+        #         case "divide":
+        #             return ("OK", divide(a, b), "")
+        #         case "exponential":
+        #             return ("OK", exp(a, b), "")
+        #         case _:
+        #             return ("ERROR", "", "UNKOWN_OPERATION")
+    
+        # except ValueError:
+        #     return ("ERROR", "", "INVALID_NUMBER")
+        # except ZeroDivisionError:
+        #     return ("ERROR", "", "DIVISION_BY_ZERO")
+>       raise NotImplementedError("Complete process calculation for coursework")
+E       NotImplementedError: Complete process calculation for coursework
+
+batch_calculator.py:34: NotImplementedError
+=========================== short test summary info ============================
+FAILED test_batch_calculator.py::test_process_add_calculation - NotImplemente...
+FAILED test_batch_calculator.py::test_process_multiply_calculation - NotImple...
+FAILED test_batch_calculator.py::test_process_subtract_calculation_as_floating_point
+FAILED test_batch_calculator.py::test_process_divide_calculation - NotImpleme...
+FAILED test_batch_calculator.py::test_process_invalid_operation - NotImplemen...
+FAILED test_batch_calculator.py::test_process_division_by_zero - NotImplement...
+FAILED test_batch_calculator.py::test_process_invalid_number - NotImplemented...
+FAILED test_batch_calculator.py::test_process_non_numberic_number - NotImplem...
+FAILED test_batch_calculator.py::test_process_exponential_number - NotImpleme...
+========================= 9 failed, 8 passed in 0.07s ==========================
