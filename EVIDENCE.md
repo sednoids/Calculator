@@ -17,9 +17,9 @@ submit the final CI run as a separate PDF or screenshot.
 ## 1. Starting point and Git review
 
 - Starting commit: bc7f93c076a37e5e0fb76efd0a81dbf8ee7d4201
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
-- Self-review: [what you checked in the diff and the outcome]
+- Reused lab files, tests and examples: `calculator.py`, `test_calculator.py`, `check.sh`, `run.sh`
+- Feature branch and PR: add-modulo-operator, https:⁄⁄github.com⁄sednoids⁄Calculator⁄pull⁄3, https:⁄⁄github.com⁄sednoids⁄Calculator⁄pull⁄3.pdf in evidence/
+- Self-review: Ensured that all tests passed by running the check.sh script, changes were successfully merged. 
 
 ## 2. Test failure, diagnosis and fix
 
@@ -36,22 +36,21 @@ missing feature is acceptable; retain the test in the final suite.
 
 ## 3. Repeatable checks and local hook
 
-- Common check script: [path and invocation used locally and in CI]
-- Prerequisites and hook installation: [commands or README reference]
-- Blocked commit attempt: [short transcript, base commit and working-tree state]
-- Permitted commit after the fix: [short transcript and resulting hash]
-- Hook limitations and independent CI checks: [your explanation]
-
+- Common check script: /Calculator/check.sh
+- Prerequisites and hook installation: Refer to `REAMDE.md`
+- Blocked commit attempt: Refer to `evidence/git_hook_assertion_error.png`, `evidence/git_hook_commit_before_invalid_test.png`, `evidence/git_hook_blocked_commit.png` `evidence/git_hook_blocked_comit.png`, `evidence/git_hook_fix_passed_tests.png`. The tests failing will keep us from commiting and pushing as everything is up to date thanks to the Git hook. The reason why no push can be made when we fix the changes the moment the tests pass is because everything is up-to-date. 
+- Permitted commit after the fix: Refer to evidence/successful_commit_attempt_git_hook.png
+- Hook limitations and independent CI checks: Hooks can easily be bypassed by passing the option `--no-verify` to the `git commit` command, hence why CI checks are needed to verify that no tests have failed before pushing/merging changes in `main`.
 The hook may use the same failure case as section 2 or another case. A blocked
 commit attempt has no new commit hash; identify its base commit and changes.
 
 ## 4. Native and container batch runs
 
-- Native normal/mixed runs: [commands and saved output/diagnostic paths]
-- Container build/run commands and image tag: [README reference or commands]
+- Native normal/mixed runs: `python3 batch_runner.py data/normal.csv results.csv`, `python3 batch_runner.py data/mixed.csv mixed-results.csv`, `results.csv` and `mixed-results.csv` contains the outputs of the processed calculations.
+- Container build/run commands and image tag: Refer to `README.md`
 - Input/output transfer: [how files enter and leave the container]
-- Mixed-run interpretation: [summary, one error and later successful records]
-- Python version and Docker environment: [what you used]
+- Mixed-run interpretation: Mixed runs contain normal data and erroneous data, after the latter command aforementioned is ran, the number of successful and unsuccessful checks will be output.
+- Python version and Docker environment: Python 3.15.2, Docker (podman) 6.2.1, Fedora Linux 45
 
 ## 5. Container checks in CI during development
 
