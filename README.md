@@ -53,11 +53,13 @@ All these tests are in `test_calculator.py`.
 
 ### Exit statuses
 
-Run `echo $?` to show the exit status of the test. The output can be:
+Run `echo $?` to show the exit status of the test after `./check.sh` has finished execution. The output can be:
 
 - `0` - no tests failed
 - `1` - at least one test failed
 - `5` - no tests were collected
+
+## Building Docker
 
 ## Cloning and using Git hook
 
