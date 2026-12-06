@@ -1,6 +1,6 @@
 name: Automated Release
 on:
-  push:
+  release:
     tags:
       - 'v.*'
 permissions:
