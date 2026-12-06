@@ -2,7 +2,7 @@ name: Automated Release
 on:
   release:
     tags:
-      - ['v*]
+      - ['v*']
 permissions:
   contents: write
 jobs:
