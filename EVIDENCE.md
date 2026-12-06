@@ -38,9 +38,9 @@ missing feature is acceptable; retain the test in the final suite.
 
 - Common check script: /Calculator/check.sh
 - Prerequisites and hook installation: Refer to `REAMDE.md`
-- Blocked commit attempt: Refer to evidence/blocked_commit_attempt_NUMBER.png
+- Blocked commit attempt: Refer to `evidence/git_hook_assertion_error.png`, `evidence/git_hook_commit_before_invalid_test.png`, `evidence/git_hook_blocked_commit.png` `evidence/git_hook_blocked_comit.png`, `evidence/git_hook_fix_passed_tests.png`. The tests failing will keep us from commiting and pushing as everything is up to date thanks to the Git hook. The reason why no push can be made when we fix the changes the moment the tests pass is because everything is up-to-date. 
 - Permitted commit after the fix: Refer to evidence/successful_commit_attempt_git_hook.png
-- Hook limitations and independent CI checks: Hooks can easily be bypassed by passing the option `no-verify` to the `git commit` command, hence why CI checks are needed to verify that no tests have failed before pushing/merging changes in `main`.
+- Hook limitations and independent CI checks: Hooks can easily be bypassed by passing the option `--no-verify` to the `git commit` command, hence why CI checks are needed to verify that no tests have failed before pushing/merging changes in `main`.
 The hook may use the same failure case as section 2 or another case. A blocked
 commit attempt has no new commit hash; identify its base commit and changes.
 
@@ -50,7 +50,7 @@ commit attempt has no new commit hash; identify its base commit and changes.
 - Container build/run commands and image tag: Refer to `README.md`
 - Input/output transfer: [how files enter and leave the container]
 - Mixed-run interpretation: Mixed runs contain normal data and erroneous data, after the latter command aforementioned is ran, the number of successful and unsuccessful checks will be output.
-- Python version and Docker environment: Python 3.15.2, 
+- Python version and Docker environment: Python 3.15.2, Docker (podman) 6.2.1, Fedora Linux 45
 
 ## 5. Container checks in CI during development
 
