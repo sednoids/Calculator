@@ -19,7 +19,7 @@ submit the final CI run as a separate PDF or screenshot.
 - Starting commit: bc7f93c076a37e5e0fb76efd0a81dbf8ee7d4201
 - Reused lab files, tests and examples: `calculator.py`, `test_calculator.py`, `check.sh`, `run.sh`
 - Feature branch and PR: add-modulo-operator, https:⁄⁄github.com⁄sednoids⁄Calculator⁄pull⁄3, https:⁄⁄github.com⁄sednoids⁄Calculator⁄pull⁄3.pdf in evidence/
-- Self-review: Ensured that all tests passed by running the check.sh script, changes were successfully merged. 
+- Self-review: Ensured that all tests passed (new included) by running the check.sh script, changes were successfully merged. 
 
 ## 2. Test failure, diagnosis and fix
 
